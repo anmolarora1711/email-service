@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 4px;
+      padding: 20px;
+      border: 1px solid #e0e0e0;
+    }
+    .link {
+      background:#007bff;
+      color:#fff;
+      padding:10px 16px;
+      text-decoration:none;
+      border-radius:4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Welcome to <%= appName %> 🎉</h2>
+    <p>Hi <strong><%= userName %></strong>,</p>
+    <p>We’re excited to have you on board. You can now sign in and start using all the features we offer.</p>
+    <% if (typeof ctaLink !== 'undefined' && ctaLink) { %>
+      <p>
+        <a class="link" href="<%= ctaLink %>">
+          Get Started
+        </a>
+      </p>
+    <% } %>
+    <p>Thanks,<br/>The <%= appName %> Team</p>
+  </div>
+</body>
+</html>
